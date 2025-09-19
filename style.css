@@ -1,0 +1,67 @@
+.bg-white{
+    background-color: white;
+}
+.bg-black{
+    background-color: black;
+}
+.bg-gray{
+    background-color: gray;
+}
+.font-25{
+    font-size: 25px;
+}
+.font-15{
+    font-size: 15px;
+}
+.font-white{
+    color: white;
+}
+.padding-8{
+    padding: 8px;
+}
+.marginy-10{
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.height-400{
+    height: 400px;
+}
+.height-150{
+    height: 150px;
+}
+.height-200{
+    height: 200px;
+}
+.width-200{
+    width: 200px;
+}
+.width-700{
+    width: 700px;
+} 
+.width-184{
+    width: 184px;
+}
+.flex{
+    display: flex;
+}
+.flex-row{
+    flex-direction: row;
+}
+.flex-column{
+    flex-direction: column;
+}
+.justify-space-evenly{
+    justify-content: space-evenly;
+}
+.align-items-center{
+    align-items: center;
+}
+.text-align-center{
+    text-align: center;
+}
+.border-none{
+    border: none;
+}
+.box-shadow{
+    box-shadow: 4px 4px 4px 4px rgba(80, 79, 79, 0.2); 
+}
